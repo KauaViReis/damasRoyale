@@ -30,7 +30,7 @@ A interface conta com uma estética premium em *glassmorphism* escuro e detalhes
 | :---: | :--- | :---: |
 | 🥇 1º | **KAUA3** | 1290 |
 
-*Última atualização: 30/11/2026, 02:26 (Automático)*
+*Última atualização: 01/12/2026, 10:21 (Automático)*
 
 <!-- TOP_RANKING_END -->
 
